@@ -31,7 +31,8 @@ dotnet add package CSVizionSDK
 #### [Linux ARM64](https://developer.technexion.com/docs/vision-software/vizionsdk/csharp/csvizionsdk-installation#arm-aarch64)
 - NVIDIA Jetson (JetPack6 or later)
 - NXP-i.MX8MM, NXP-i.MX8MQ, NXP-i.MX8MP, NXP-i.MX93, NXP-i.MX95
-- TI-TDA4VM
+- TI-TDA4VM, TI-AM62X, TI-AM62A-LP
+- BeagleBoard
 - Raspberry Pi 4, Raspberry Pi 5
   
 ## Documents
