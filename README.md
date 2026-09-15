@@ -26,7 +26,7 @@ dotnet add package CSVizionSDK
 #### [Windows x64](https://developer.technexion.com/docs/vision-software/vizionsdk/csharp/csvizionsdk-installation#windows-x64)
 - Windows 10 and 11 (64-bit)
 #### [Linux x64](https://developer.technexion.com/docs/vision-software/vizionsdk/csharp/csvizionsdk-installation#linux-x86_64)
-- Ubuntu Desktop 20.04 and 22.04 (64-bit)
+- Ubuntu Desktop 20.04 ~ 26.04 (64-bit)
 - UP Squared Pro 7000
 #### [Linux ARM64](https://developer.technexion.com/docs/vision-software/vizionsdk/csharp/csvizionsdk-installation#arm-aarch64)
 - NVIDIA Jetson (JetPack6 or later)
@@ -34,6 +34,7 @@ dotnet add package CSVizionSDK
 - TI-TDA4VM, TI-AM62X, TI-AM62A-LP
 - BeagleBoard
 - Raspberry Pi 4, Raspberry Pi 5
+- Synaptics SL2610
   
 ## Documents
 - Github Pages: https://github.com/TechNexion
