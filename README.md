@@ -42,6 +42,11 @@ dotnet add package CSVizionSDK
 - VizionSDK C# Installation: https://developer.technexion.com/docs/vision-software/vizionsdk/csharp/csvizionsdk-installation
 - VizionSDK API User Guide: https://developer.technexion.com/docs/category/vizionsdk-api
 
+## License
+CSVizionSDK and the samples in this repository are licensed under the [MIT License](LICENSE).
+
+Third-party components, the `VxFx3Cyusb3.dll` plugin (Windows) and the camera firmware images that come with VizionSDK packages are not covered by the MIT License. See the [VizionSDK notice](https://github.com/TechNexion-Vision/vizionsdk/blob/main/NOTICE.md) for details.
+
 ## Related links
 
 - [Technexion Main Page](https://www.technexion.com/)
